@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101318">
+  <title>Shark — мессенджер</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="logo">S</div><div><b>Shark</b><small>сообщения без лишнего</small></div></div>
+      <div class="me"><div class="avatar me-avatar">М</div><div class="person"><b>Михаил</b><small><i class="online-dot"></i> В сети</small></div><button class="icon-btn" title="Настройки" id="settingsBtn">⚙</button></div>
+      <div class="search"><span>⌕</span><input id="search" placeholder="Поиск чатов"></div>
+      <div class="section-title"><span>СООБЩЕНИЯ</span><button class="plus" id="newChat">＋</button></div>
+      <nav class="chat-list" id="chatList"></nav>
+      <div class="sidebar-bottom"><button class="nav-btn active">◫ <span>Чаты</span></button><button class="nav-btn" id="groupsBtn">♧ <span>Группы</span></button><button class="nav-btn" id="profileBtn">◎ <span>Профиль</span></button></div>
+    </aside>
+    <section class="conversation">
+      <header class="topbar">
+        <button class="icon-btn mobile-back" id="backBtn">‹</button>
+        <div class="avatar" id="headAvatar">А</div>
+        <div class="head-person"><b id="headName">Алексей</b><small id="headStatus">в сети</small></div>
+        <div class="top-actions"><button class="icon-btn" title="Голосовой звонок" id="callBtn">☎</button><button class="icon-btn" title="Видеозвонок" id="videoBtn">▣</button><button class="icon-btn" title="Информация">⋯</button></div>
+      </header>
+      <div class="messages" id="messages">
+        <div class="day-label">СЕГОДНЯ</div>
+      </div>
+      <div class="typing" id="typing"></div>
+      <form class="composer" id="composer">
+        <button type="button" class="icon-btn attach" id="attachBtn" title="Прикрепить фото">＋</button>
+        <input type="file" id="photoInput" accept="image/*" hidden>
+        <input id="messageInput" autocomplete="off" placeholder="Написать сообщение…">
+        <button type="button" class="icon-btn sticker" id="stickerBtn" title="Стикеры">☺</button>
+        <button class="send-btn" aria-label="Отправить">➤</button>
+      </form>
+      <div class="sticker-pop" id="stickerPop"><button>😀</button><button>❤️</button><button>🔥</button><button>😂</button><button>👍</button><button>🦈</button></div>
+    </section>
+    <aside class="details" id="details">
+      <div class="details-head">Информация</div>
+      <div class="profile-card"><div class="avatar big" id="detailAvatar">А</div><h3 id="detailName">Алексей</h3><p id="detailStatus">В сети</p><div class="profile-actions"><button id="detailCall">☎</button><button id="detailVideo">▣</button><button>⌕</button></div></div>
+      <div class="detail-block"><span>О Shark</span><p>Простой способ быть на связи.</p></div>
+      <div class="detail-block"><span>Медиафайлы</span><p id="mediaCount">Пока нет фотографий</p></div>
+    </aside>
+  </main>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
